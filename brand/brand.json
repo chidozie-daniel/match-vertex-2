@@ -1,0 +1,33 @@
+{
+  "name": "Match Vertex",
+  "legalName": "Match Vertex",
+  "tagline": "Precision. Analysis. Better Football Insights.",
+  "description": "A football analysis and prediction platform offering researched selections, daily insights, VIP membership, and a verifiable results ledger.",
+  "year": 2026,
+  "accent": "#3DFA7A",
+  "surfaces": {
+    "ink": "#0B0F0C",
+    "surface": "#121816",
+    "elevated": "#1A221C",
+    "muted": "#8A968C",
+    "text": "#E8EDE9",
+    "rule": "#243028"
+  },
+  "contact": {
+    "email": "hello@matchvertex.com",
+    "phone": "+256 700 000 000",
+    "whatsappDirect": "https://wa.me/256700000000",
+    "whatsappChannel": "https://whatsapp.com/channel/PLACEHOLDER",
+    "telegramChannel": "https://t.me/matchvertex",
+    "telegramAdmin": "https://t.me/matchvertex_admin"
+  },
+  "payments": {
+    "provider": "flutterwave",
+    "currencies": ["UGX", "USD"],
+    "methods": ["Mobile Money (MTN / Airtel)", "Card"]
+  },
+  "compliance": {
+    "ageGate": "18+",
+    "disclaimer": "Match Vertex provides sports analysis and information for entertainment. Outcomes are never guaranteed. Please gamble responsibly."
+  }
+}
