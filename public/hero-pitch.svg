@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f1a12"/>
+      <stop offset="100%" stop-color="#0b0f0c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="70%" cy="45%" r="45%">
+      <stop offset="0%" stop-color="#3dfa7a" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#3dfa7a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <!-- pitch outline -->
+  <g fill="none" stroke="#3dfa7a" stroke-opacity="0.18" stroke-width="2">
+    <rect x="220" y="140" width="1160" height="620" rx="8"/>
+    <line x1="800" y1="140" x2="800" y2="760"/>
+    <circle cx="800" cy="450" r="90"/>
+    <rect x="220" y="300" width="180" height="300"/>
+    <rect x="220" y="360" width="90" height="180"/>
+    <rect x="1200" y="300" width="180" height="300"/>
+    <rect x="1290" y="360" width="90" height="180"/>
+  </g>
+  <!-- flood lights suggestion -->
+  <g fill="#e8ede9" fill-opacity="0.06">
+    <ellipse cx="400" cy="120" rx="180" ry="40"/>
+    <ellipse cx="1200" cy="120" rx="180" ry="40"/>
+  </g>
+</svg>
